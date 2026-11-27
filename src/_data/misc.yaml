@@ -16,6 +16,9 @@ code:
     link: "https://patterns-of-growth.vercel.app/"
 
 notes:
+  - title: "Gaussian Processes for Perturbations of Autocorrelated Data"
+    date: "2026"
+    link: "/misc/notes/privacy"
   - title: "Advanced semantics course notes"
     date: "2026"
     link: "/misc/notes/semantics"
