@@ -1,3 +1,12 @@
+- title: "Statistical Characteristics of Pediatric Continuous Glucose Monitoring Data"
+  venue: "Boston Children's Hospital"
+  date: "Dec 2026"
+  links:
+    - name: "Paper"
+      link: "../assets/work/Stat_CGM.pdf"
+    - name: "Code"
+      link: "https://github.com/leesadie/stat-cgm"
+
 - title: "T1D REACHOUT–A Mobile App to Deliver Peer-Led Mental Health Support to Adults Living With Type 1 Diabetes: Co-Design and Development Process"
   venue: "JMIR Diabetes"
   date: "Mar 2026"
