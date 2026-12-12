@@ -20,11 +20,11 @@ experience:
     title: "Research Assistant - Computational Health Informatics Program"
     date: "Jun 2026 - Present"
     bullets:
-      - "Evaluating frontier LLMs for clinical decision support using clinician-annotated benchmark datasets to measure model safety and deployment readiness."
+      - "Designing a benchmark to evaluate the safety of frontier LLMs for clinical decision support in type 1 diabetes with clinician-annotated datasets."
       - "Building custom LLM evaluation pipelines in Python to automate scoring and model comparisons."
-      - "Engineered deterministic natural language processing to parse unstructured clinical text, enabling targeted cohort segmentation."
-      - "Developing visual interfaces to communicate results to technical and non-technical clinical stakeholders."
-      - "Using state space models to forecast long-term continuous glucose trajectories and dynamics."
+      - "Enabled targeted cohort segmentation by parsing unstructured clinical text from the EHR in FHIR format."
+      - "Developing visual interfaces to communicate benchmark results to clinical stakeholders."
+      - "Using probabilistic forecasting to predict long-term continuous glucose trajectories and glycemic events."
   - company: "Mayo Clinic"
     title: "Research Student - Mayo Clinic Platform"
     date: "May - Aug 2025"
@@ -62,7 +62,7 @@ awards:
 
 skills:
   - "Languages: Python, R, SQL, JavaScript/TypeScript, HTML/CSS"
-  - "Tools/Frameworks: Git, Docker, Linux/Bash, PyTorch, pymc, MongoDB, Power BI, React, REDCap"
+  - "Tools/Frameworks: Git, Docker, Linux/Bash, PyTorch, MongoDB, Power BI, Looker, React, REDCap"
 
 teaching:
   - company: "University of British Columbia"
