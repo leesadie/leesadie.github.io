@@ -1,0 +1,17 @@
+---
+layout: base-layout.njk
+pagination:
+    data: work
+    size: 1
+    alias: work
+permalink: "/work/{{ work.slug }}/"
+eleventyComputed:
+    title: "{{ work.title }}"
+---
+
+<p class="work-page-title">
+  {{ work.full_title }}
+</p>
+<p class="work-page-desc">
+    {{ work.desc }}
+</p>

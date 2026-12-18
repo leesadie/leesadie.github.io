@@ -7,9 +7,9 @@
 }
 
 body {
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: Helvetica, Arial, sans-serif;
   color: #212529;
-  background-color: #ffffff;
+  background-color: #FBFBFB;
   line-height: 1.5;
   font-size: 16px;
   margin: 0 auto;
@@ -24,7 +24,7 @@ hr {
 }
 
 .site-content {
-  max-width: 640px;
+  max-width: 800px;
   margin: 0 auto;
   padding: 100px 24px;
 }
@@ -37,7 +37,6 @@ header > div > div {
 
 header a[href="/"] {
   color: #212529;
-  font-weight: 500;
   text-decoration: none;
   margin-right: auto;
 }
@@ -73,29 +72,46 @@ h4 {
 }
 
 /* Work */
+.work-link {
+  text-decoration: none;
+}
+
+.work-list {
+  width: 100%;
+}
+
 .work-item {
-  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 3.75rem minmax(0, 1fr) 4rem 5rem;
+  align-items: baseline;
+  gap: 0 1.25rem;
+  padding: 0.3rem 0;
+  border-bottom: 1px solid #0a0a0a;
+  color: #111111;
 }
 
-.work-title {
-  margin: 0 0 0.25rem 0;
+.work-item:hover {
+  background-color: #E8E8E8;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.work-date,
+.work-title,
+.work-category,
+.work-type {
+  margin: 0;
+}
+
+.work-type {
+  color: #616161;
+  text-align: right;
+}
+
+/* Work page */
+.work-page-title {
+  font-size: larger;
   font-weight: 500;
-}
-
-.work-meta {
-  margin: 0 0 0.5rem 0;
-  color: #666;
-}
-
-.work-links a {
-  margin-right: 0.5rem;
-  color: #666;
-  text-decoration: underline;
-  font-size: 15px;
-}
-
-.work-links a:hover {
-  color: #212529;
 }
 
 /* Misc */
@@ -150,22 +166,6 @@ h4 {
   margin-top: 0.25rem;
   margin-bottom: 0.25rem;
 }
-
-/* main ul, 
-main ol {
-  padding-left: 1.5rem; 
-  margin-top: 0.25rem;
-  margin-bottom: 0;
-} */
-
-/* main ul ul, 
-main ol ol, 
-main ul ol, 
-main ol ul {
-  padding-left: 1.5rem;
-  margin-top: 0.25rem;
-  margin-bottom: 0.25rem;
-} */
 
 main li {
   margin-top: 0.15rem;
@@ -266,8 +266,8 @@ main th {
 /* Photos */
 .photos-list li {
   list-style-type: none;
-  padding: 0;
-  margin: 0;
+  padding: 0 0 2px 0;
+  margin: 0 0 0 12px;
 }
 
 .photo-grid {

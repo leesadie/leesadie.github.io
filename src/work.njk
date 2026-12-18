@@ -3,21 +3,15 @@ title: Work
 layout: base-layout.njk
 ---
 
-<p>Selected work</p>
-
 <div class="work-list">
   {% for item in work %}
-    <article class="work-item">
-      <p class="work-title">{{ item.title }}</p>
-      <p class="work-meta"><em>{{ item.venue }}. {{ item.date }}.</em></p>
-      
-      {% if item.links %}
-        <p class="work-links">
-          {% for link in item.links %}
-            <a href="{{ link.link }}">{{ link.name }}</a>{% if not loop.last %} {% endif %}
-          {% endfor %}
-        </p>
-      {% endif %}
-    </article>
+    <a class="work-link" href={{ item.link }}>
+      <article class="work-item">
+        <span class="work-date">{{ item.date }}</span>
+        <span class="work-title">{{ item.title }}</span>
+        <span class="work-category">{{ item.category }}</span>
+        <span class="work-type">{{ item.type }}</span>
+      </article>
+    </a>
   {% endfor %}
 </div>
